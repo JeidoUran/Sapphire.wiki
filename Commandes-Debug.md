@@ -7,7 +7,7 @@ Commandes générales
 | `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut |
 | `info` |   `!info`   | Montre les infos du serveur ||
 | `help` |   `!help`   | Liste les commandes Debug utilisables avec votre GMRank ||
-| `inject` | `!inject <file name>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. | `!inject Mes Documents\test.dat`|
+| `inject` | `!inject <file name>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. | `!inject Mes Documents\test.dat`|
 | `injectc` | `!injectc <file name>` | Injects a premade chat packet to the calling character |
 
 !set Commands
