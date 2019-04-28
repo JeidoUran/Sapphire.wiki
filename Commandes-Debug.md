@@ -81,9 +81,9 @@ Commandes générales
 
 | Name | Usage | Details | Exemple |
 |---------|-----------|------------|---------|
-| `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande RP. |
-| `add` ou `addnpc` ou `addspec `|   `!rp add`   | Ajoute votre cible à la liste des participants à la session RP, respectivement en tant que joueur, NPC, ou Spectateur.
-| `zone` |   `!rp zone <ZoneID> <x> <y> <z>`   | Définit une zone de départ pour la session RP | `!rp zone 621 150 0 124` définira la zone de départ de la session aux Lacs, aux coordonnées internes X150 Y0 Z124.
+| `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande `!rp` |
+| `add` ou `addnpc` ou `addspec `|   `!rp add`   | Ajoute votre cible à la liste des participants à la session RP, respectivement en tant que joueur, NPC, ou Spectateur
+| `zone` |   `!rp zone <ZoneID> <x> <y> <z>`   | Définit une zone de départ pour la session RP | `!rp zone 621 150 0 124` définira la zone de départ de la session aux Lacs, aux coordonnées internes X150 Y0 Z124
 | `theme` |   `!rp theme <theme>`   | Définit un thème pour la session RP | `!rp theme La bataille finale du Bolb` définira le thème de la session RP en `La bataille finale du Bolb`
 | `test` |   `!rp test`   | Vous renvoie une liste des participants, de la zone et du thème de la session RP, sans la déclencher
 | `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
