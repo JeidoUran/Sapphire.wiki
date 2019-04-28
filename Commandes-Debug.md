@@ -1,0 +1,111 @@
+This place lists the Current Debug Commands (! Commands)
+
+Commandes générales
+
+| Name | Usage | Details | Exemple |
+|---------|-----------|------------|---------|
+| `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut |
+| `info` |   `!info`   | Montre les infos du serveur ||
+| `help` |   `!help`   | Liste les commandes Debug utilisables avec votre GMRank ||
+| `inject` | `!inject <file name>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. | `!inject Mes Documents\test.dat`|
+| `injectc` | `!injectc <file name>` | Injects a premade chat packet to the calling character |
+
+!set Commands
+
+| Name | Usage | Details | Exemple |
+|---------|-----------|------------|---------|
+| `pos` |   `!set pos <x> <y> <z>`   | Change votre position dans la zone actuelle |  `!set pos 0 0 0` vous placera aux coordonnées internes 0 0 0 de la zone |
+| `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Unlocks the discovery point entered |
+| `discovery_reset` |   `!set discovery_reset`   | Resets all Discover Points |
+| `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer
+| `tele` |   `!set tele <AetheryteID>`   | Instantly teleports to the Aetheryte ID entered|
+| `cfpenalty` |   `!set cfpenalty <time>`   | Sets a Duty Finder penalty (in minutes)|
+| `mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur
+| `festival` |   `!set festival <festivalID> <additionalID>`   | Sets the current festival to the ID entered|
+| `festivaldisable` |   `!set festivaldisable`   | Disables the current festival|
+| `bgm` |   `!set bgm <BGMID>`   | Change la musique actuelle pour tous les joueurs aux alentours | `!set bgm 586` jouera _eScape_
+| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture |
+| `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` changera le GMRank de la cible de son rang actuel à 1
+| `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr
+| `targetmodel` ou `tmodel` |   `!set tmodel <ModelChara>`   | Modifie l'apparence de votre cible. | `!set tmodel 2335`  transformera votre cible en Midgardsormr
+| `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`
+
+
+!get Commands
+
+
+| Name | Usage | Details |
+|---------|-----------|------------|
+| `pos` |   `!get pos`   | Indique votre position actuelle dans la zone |
+
+!add Commands
+
+| Name | Usage | Details |
+|---------|-------|---------|
+| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Spawns the entered bNPC on the calling character (make sure you enter the bNPC's name and not its ID, for example, `!add bnpc littleladybug_49`)|
+| `status` |   `!add status <StatusID> <Duration> <Param>`   | Inflicts the entered Status Effect to the calling character |
+| `title` |   `!add title <TitleID>`   | Adds the entered Title to the list of available Titles|
+| `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
+| `actrl` |   Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered  |
+
+!instance Commands
+
+| Name | Usage | Details |
+|------|-------|---------|
+| `create` or `cr` | `!instance cr <ContentFinderConditionID>` | Creates an instance for the InstanceContent entered and gives you its ID |
+| `bind` | `!instance bind <InstanceID>` | Binds player to the instance entered |
+| `unbind` | `!instance unbind <InstanceID>` | Unbinds player from the instance entered |
+| `createzone` or `crz` | `!instance crz <ZoneID>` | Creates an instance for the zone or PublicContent entered and gives you its ID|
+| `set` | `!instance set <index> <value>` | Alters the director vars of the instance |
+| `objstate` | `!instance objflag <Eobj Name> <state>` | Alters the state of the eobj entered<br>(In most cases, `1` disables them, and `0` enables them)|
+| `objflag` | `!instance objflag <Eobj Name> <flag1> <flag2>` | Alters the flags of the eobj entered|
+| `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered<br>Only works in InstanceContent|
+| `return` or `ret` | `!instance ret` | Exits the current instance|
+| `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the instance entered|
+
+!publiccontent or !pc Commands
+
+| Name | Usage | Details |
+|------|-------|---------|
+| `create` or `cr` | `!instance cr <ContentFinderConditionID>` | Creates an instance for the PublicContent entered and gives you its ID |
+| `bind` | `!instance bind <InstanceID>` | Binds player to the instance entered |
+| `unbind` | `!instance unbind <InstanceID>` | Unbinds player from the instance entered |
+| `set` | `!instance set <index> <value>` | Alters the director vars of the instance |
+| `objstate` | `!instance objflag <Eobj Name> <state>` | Alters the state of the eobj entered<br>(In most cases, `1` disables them, and `0` enables them)|
+| `objflag` | `!instance objflag <Eobj Name> <flag1> <flag2>` | Alters the flags of the eobj entered|
+| `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered<br>Only works in InstanceContent|
+| `return` or `ret` | `!instance ret` | Exits the current instance|
+| `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the instance entered|
+
+!rp Commands
+
+| Name | Usage | Details | Exemple |
+|---------|-----------|------------|---------|
+| `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande RP. |
+| `add` ou `addnpc` ou `addspec `|   `!rp add`   | Ajoute votre cible à la liste des participants à la session RP, respectivement en tant que joueur, NPC, ou Spectateur.
+| `zone` |   `!rp zone <ZoneID> <x> <y> <z>`   | Définit une zone de départ pour la session RP | `!rp zone 621 150 0 124` définira la zone de départ de la session aux Lacs, aux coordonnées internes X621 Y150 Z0.
+| `theme` |   `!rp theme <theme>`   | Définit un thème pour la session RP | `!rp theme La bataille finale du Bolb` définira le thème de la session RP en `La bataille finale du Bolb`
+| `test` |   `!rp test`   | Vous renvoie une liste des participants, de la zone et du thème de la session RP, sans la déclencher
+| `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
+| `log` |   `!rp log <message>`   | Ajoute manuelle un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
+| `call` |   `!rp call`   | Téléporte tous les participants à la session RP vers vous
+| `blackscreen` |   `!rp blackscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande y mets fin
+| `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
+
+
+!replay Commands
+
+| Name | Usage | Details |
+|---------|-------|---------|
+| `start` |   `!replay start <folder name>`   | Starts replaying the packets contained in the folder entered |
+| `stop` |   `!replay stop`   | Stops a replay |
+| `info` |   `!replay info`   | Shows infos about an ongoing replay |
+
+!script Commands
+
+| Name | Usage | Details |
+|------|-------|---------|
+| `unload` | `!script unload <name>` | Unloads a currently loaded script via its set name |
+| `find` or `f` | `!script find <name>` | Searches loaded scripts names for the search term - case sensitive |
+| `load` or `l` | `!script load <path>` | Loads the specified script from the supplied path |
+| `queuereload` or `qrl` | `!script find queuereload <name>` | Queues a script to be reloaded on the next server tick |
