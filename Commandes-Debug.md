@@ -87,7 +87,7 @@ Commandes générales
 | `theme` |   `!rp theme <theme>`   | Définit un thème pour la session RP | `!rp theme La bataille finale du Bolb` définira le thème de la session RP en `La bataille finale du Bolb`
 | `test` |   `!rp test`   | Vous renvoie une liste des participants, de la zone et du thème de la session RP, sans la déclencher
 | `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
-| `log` |   `!rp log <message>`   | Ajoute manuelle un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
+| `log` |   `!rp log <message>`   | Ajoute manuellement un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
 | `call` |   `!rp call`   | Téléporte tous les participants à la session RP vers vous
 | `blackscreen` |   `!rp blackscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande y mets fin
 | `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
