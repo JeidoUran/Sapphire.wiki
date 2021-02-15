@@ -8,7 +8,7 @@ Commandes générales
 | `info` |   `!info`   | Affiche votre rang de GM et les infos du serveur || Non |
 | `help` |   `!help`   | Liste les commandes Debug utilisables avec votre GMRank || Non |
 | `inject` | `!inject <nom du fichier>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. | `!inject Mes Documents\test.dat`| Non |
-| `injectc` | `!injectc <nom du fichier>` | Injecte un packet de chat capturé au préalable. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. || Non |
+| `injectc` | `!injectc <nom du fichier>` | Injecte un packet de chat capturé au préalable. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur || Non |
 
 !set Commands
 
@@ -22,7 +22,7 @@ Commandes générales
 | `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer | Oui |
 | `cfpenalty` |   `!set cfpenalty <time>`   | Inflige une pénalité d'outil de mission (en minutes) || Non |
 | `eorzatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
-| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle où c'est normalement impossible, comme les donjons. Cette commande peut servir en cas de dysfonctionnement du vol. | Oui |
+| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle où c'est normalement impossible, comme les donjons. Cette commande peut servir en cas de dysfonctionnement du vol | Oui |
 | `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` passera le GMRank de la cible à 1. | Oui |
 | `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
 | `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
@@ -94,7 +94,7 @@ Commandes générales
 | `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
 | `log` |   `!rp log <message>`   | Ajoute manuellement un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
 | `call` |   `!rp call`   | Téléporte tous les participants à la session RP vers vous
-| `blackscreen` |   `!rp blackscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande y mets fin
+| `loadscreen` |   `!rp loadscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande, ou téléporter un joueur y mets fin
 | `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
 
 
