@@ -22,7 +22,7 @@ Commandes générales
 | `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer | Oui |
 | `cfpenalty` |   `!set cfpenalty <time>`   | Inflige une pénalité d'outil de mission (en minutes) || Non |
 | `eorzatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
-| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle ou c'est normalement impossible, ou les donjons. Cette commande peut servir en cas de dysfonctionnement du vol. | Oui |
+| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle où c'est normalement impossible, comme les donjons. Cette commande peut servir en cas de dysfonctionnement du vol. | Oui |
 | `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` passera le GMRank de la cible à 1. | Oui |
 | `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
 | `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
