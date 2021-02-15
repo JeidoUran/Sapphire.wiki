@@ -15,21 +15,27 @@ Commandes générales
 | Nom | Utilisation | Détails | Exemple | Peut être utilisé sur cible ? |
 |---------|-----------|------------|---------|---------|
 | `pos` |   `!set pos <x> <y> <z>`   | Change votre position dans la zone actuelle (note : il s'agit des coordonnées internes et non celles visibles sous la mini-map) |  `!set pos 0 0 0` vous placera aux coordonnées internes 0 0 0 de la zone | Oui |
+| `tele` |   `!set tele <AetheryteID>`   | Téléporte instantanément vers l'étherite dont l'ID à été entré || Non |
 | `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Découvre des parties de mini-map en fonction des ID entrés || Non |
 | `discovery_reset` |   `!set discovery_reset`   | Réinitialise toutes les maps du jeu, et les affiche comme étant non-découvertes || Non |
+| `bgm` |   `!set bgm <BGMID>`   | Change la musique actuelle pour tous les joueurs aux alentours | `!set bgm 586` jouera _eScape_ | Non |
 | `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer | Oui |
-| `tele` |   `!set tele <AetheryteID>`   | Téléporte instantanément vers l'étherite dont l'ID à été entré || Non |
 | `cfpenalty` |   `!set cfpenalty <time>`   | Inflige une pénalité d'outil de mission (en minutes) || Non |
 | `eorzatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
+| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle ou c'est normalement impossible, ou les donjons. Cette commande peut servir en cas de dysfonctionnement du vol. | Oui |
+| `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` passera le GMRank de la cible à 1. | Oui |
+| `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
+| `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
+| `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été designé. | `!set tpanim 1` affichera l'animation d'apparition des Asciens si vous utilisez le modèle correspondant. | Non |
+| `gearmodel` |   `!set gearmodel <slot> <valeur>`   | Modifie le visuel du slot d'équipement entré | A tester | Non |
 | `mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur | Oui |
-| `festival` |   `!set festival <festivalID> <additionalID>`   | Sets the current festival to the ID entered|
-| `festivaldisable` |   `!set festivaldisable`   | Disables the current festival|
-| `bgm` |   `!set bgm <BGMID>`   | Change la musique actuelle pour tous les joueurs aux alentours | `!set bgm 586` jouera _eScape_
-| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle ou c'est normalement impossible, ou les donjons. | Oui |
-| `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` changera le GMRank de la cible de son rang actuel à 1
-| `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr
-| `targetmodel` ou `tmodel` |   `!set tmodel <ModelChara>`   | Modifie l'apparence de votre cible. | `!set tmodel 2335`  transformera votre cible en Midgardsormr
-| `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`
+
+
+
+| `festival` |   `!set festival <festivalID> <additionalID>`   | Active les festivaux entrés | Les festivaux sont ce qui permets à certaines map de s'altérer dynamiquement, comme par exemple les cité-États lors d'évènements saisonniers | Non |
+| `festivaldisable` |   `!set festivaldisable`   | Désactive tout festival en cours || Non |
+
+
 
 
 !get Commands
