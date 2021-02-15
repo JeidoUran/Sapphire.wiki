@@ -8,7 +8,7 @@ Commandes générales
 | `info` |   `!info`   | Affiche votre rang de GM et les infos du serveur || Non |
 | `help` |   `!help`   | Liste les commandes Debug utilisables avec votre GMRank || Non |
 | `inject` | `!inject <nom du fichier>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. | `!inject Mes Documents\test.dat`| Non |
-| `injectc` | `!injectc <nom du fichier>` | Injecte un packet de chat capturé au préalable. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. || Non |
+| `injectc` | `!injectc <nom du fichier>` | Injecte un packet de chat capturé au préalable. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur. || Non
 
 !set Commands
 
