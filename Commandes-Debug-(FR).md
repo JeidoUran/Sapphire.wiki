@@ -26,7 +26,7 @@ Commandes générales
 | `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` passera le GMRank de la cible à 1. | Oui |
 | `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
 | `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
-| `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été crée. | `!set tpanim 1` affichera l'animation d'apparition des Asciens si vous utilisez le modèle correspondant. | Non |
+| `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été crée. | `!set tpanim 1` affichera l'animation de disparition des Asciens si vous utilisez le modèle correspondant, et vous fera disparaître. `!set tpanim 2` vous fera réapparaître. | Non |
 | `gearmodel` |   `!set gearmodel <slot> <valeur>`   | Modifie le visuel du slot d'équipement entré | A tester | Non |
 | `mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur | Oui |
 | `festival` |   `!set festival <festivalID> <additionalID>`   | Active les festivaux entrés | Les festivaux sont ce qui permets à certaines map de s'altérer dynamiquement, comme par exemple les cité-États lors d'évènements saisonniers | Non |
