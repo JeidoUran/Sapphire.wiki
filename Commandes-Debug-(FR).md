@@ -29,13 +29,11 @@ Commandes générales
 | `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été designé. | `!set tpanim 1` affichera l'animation d'apparition des Asciens si vous utilisez le modèle correspondant. | Non |
 | `gearmodel` |   `!set gearmodel <slot> <valeur>`   | Modifie le visuel du slot d'équipement entré | A tester | Non |
 | `mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur | Oui |
-
-
-
 | `festival` |   `!set festival <festivalID> <additionalID>`   | Active les festivaux entrés | Les festivaux sont ce qui permets à certaines map de s'altérer dynamiquement, comme par exemple les cité-États lors d'évènements saisonniers | Non |
 | `festivaldisable` |   `!set festivaldisable`   | Désactive tout festival en cours || Non |
-
-
+| `eurekastep` |   `!set eurekastep <valeur>`   | Modifie la progression de tous les joueurs autour de vous dans les zones Eurêka en fonction de la valeur entrée | Cela peut-être utile pour modifier l'apparence de zones comme Eurêka Hydatos, par exemple | Non |
+| `visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles | Oui |
+| `entitytype` |   `!set entitytype <valeur1> <valeur2> <valeur3>`   | Modifie le type de modèle, le type de sous-modèle et le type d'ennemi | `!set entitytype 2 5 4` vous fera apparaître en tant qu'ennemi pour les autres joueurs. `!set entitytype 2 6 1` vous fera apparaître comme un ennemi non ciblable et sans nom affiché. | Oui |
 
 
 !get Commands
