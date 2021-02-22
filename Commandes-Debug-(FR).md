@@ -14,7 +14,6 @@ Commandes générales
 
 | Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
-| `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut | Oui |
 | `pos` |   `!set pos <x> <y> <z>`   | Change votre position dans la zone actuelle (note : il s'agit des coordonnées internes et non celles visibles sous la mini-map) |  `!set pos 0 0 0` vous placera aux coordonnées internes 0 0 0 de la zone | Oui |
 | `tele` |   `!set tele <AetheryteID>`   | Téléporte instantanément vers l'étherite dont l'ID à été entré || Non |
 | `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Découvre des parties de mini-map en fonction des ID entrés || Non |
@@ -43,12 +42,11 @@ Commandes générales
 
 | Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
-| `title` |   `!add title <TitleID>`   | Ajoute le titre entré à la liste des titres |
-| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Spawns the entered bNPC on the calling character (make sure you enter the bNPC's name and not its ID, for example, `!add bnpc littleladybug_49`)|
-| `status` |   `!add status <StatusID> <Duration> <Param>`   | Inflicts the entered Status Effect to the calling character |
-
-| `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
-| `actrl` |   Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered  |
+| `title` |   `!add title <TitleID>`   | Ajoute le titre entré à la liste des titres || Non |
+| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Fait apparaître le bNPC entré à l'endroit où vous vous trouvez. Les noms de bNPC sont visibles sur la base de données, par exemple `!add bnpc littleladybug_49`) | Non |
+| `op` |   `!add op <OpCode>`   | Exécute l'opcode entré  || Non |
+| `actrl` | Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered  | Non |
+| `party` | `!add party` | Ajoute directement le joueur ciblé à l'équipe, quelle que soit les conditions || Oui |
 
 !get Commands
 
