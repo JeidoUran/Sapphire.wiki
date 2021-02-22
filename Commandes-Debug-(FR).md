@@ -43,7 +43,7 @@ Commandes générales
 | Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
 | `title` |   `!add title <TitleID>`   | Ajoute le titre entré à la liste des titres || Non |
-| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Fait apparaître le bNPC entré à l'endroit où vous vous trouvez. Les noms de bNPC sont visibles sur la base de données, par exemple `!add bnpc littleladybug_49`) | Non |
+| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Fait apparaître le bNPC entré à l'endroit où vous vous trouvez. Les noms de bNPC sont visibles sur la base de données, par exemple `!add bnpc littleladybug_49`) || Non |
 | `op` |   `!add op <OpCode>`   | Exécute l'opcode entré  || Non |
 | `actrl` | Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered || Non |
 | `party` | `!add party` | Ajoute directement le joueur ciblé à l'équipe, quelle que soit les conditions || Oui |
