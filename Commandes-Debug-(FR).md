@@ -2,7 +2,7 @@ Les commandes Debug sont listées ici. Elles commencent toutes avec le préfixe 
 
 Commandes générales
 
-| Nom | Utilisation | Détails | Exemple | Peut être utilisé sur cible ? |
+| Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
 | `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut | Oui |
 | `info` |   `!info`   | Affiche votre rang de GM et les infos du serveur || Non |
@@ -12,8 +12,9 @@ Commandes générales
 
 !set Commands
 
-| Nom | Utilisation | Détails | Exemple | Peut être utilisé sur cible ? |
+| Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
+| `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut | Oui |
 | `pos` |   `!set pos <x> <y> <z>`   | Change votre position dans la zone actuelle (note : il s'agit des coordonnées internes et non celles visibles sous la mini-map) |  `!set pos 0 0 0` vous placera aux coordonnées internes 0 0 0 de la zone | Oui |
 | `tele` |   `!set tele <AetheryteID>`   | Téléporte instantanément vers l'étherite dont l'ID à été entré || Non |
 | `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Découvre des parties de mini-map en fonction des ID entrés || Non |
@@ -36,15 +37,16 @@ Commandes générales
 | `entitytype` |   `!set entitytype <valeur1> <valeur2> <valeur3>`   | Modifie le type de modèle, le type de sous-modèle et le type d'ennemi | `!set entitytype 2 5 4` vous fera apparaître en tant qu'ennemi pour les autres joueurs. `!set entitytype 2 6 1` vous fera apparaître comme un ennemi non ciblable et sans nom affiché. | Oui |
 | `bnpcname` |   `!set bnpcname <ID>`   | Modifie le nom de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Cette commande est nécessaire afin d'avoir un nom affiché lorsque vous apparaissez en tant qu'ennemi, car le nom du personnage sera masqué. `!set bnpcname 7970` vous donnera le nom "Owain". | Oui |
 | `bnpcbase` |   `!set bnpcbase <ID>`   | Modifie la base de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Le terme "base" défini des attribus génériques tels que la taille, l'affichage du niveau, et autres flags spécifiques propres à certains ennemis. Ces "bases" peuvent être utilisées sur n'importe quels ennemis, même pour celles normalement prévues pour des ennemis uniques. Par exemple, `!set bnpcbase 882` vous donnera la base d'Odin, ce qui vous donnera une taille de 1, et affichera votre nom de personnage en tant que titre sous votre bNPPCName actuel, entre autres.  | Oui |
-| `displayflags` |   `!set displayflags <ID>`   | Ces flags sont parfois utilisés pour afficher certains effets spécifiques.  || Oui |
+| `displayflags` |   `!set displayflags <ID>`   | Modifie les DisplayFlags en fonction de la valeur entrée | Ces flags sont parfois utilisés pour afficher certains effets spécifiques.  | Oui |
 
 !add Commands
 
-| Name | Usage | Details |
-|---------|-------|---------|
+| Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
+|---------|-----------|------------|---------|---------|
+| `title` |   `!add title <TitleID>`   | Ajoute le titre entré à la liste des titres |
 | `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Spawns the entered bNPC on the calling character (make sure you enter the bNPC's name and not its ID, for example, `!add bnpc littleladybug_49`)|
 | `status` |   `!add status <StatusID> <Duration> <Param>`   | Inflicts the entered Status Effect to the calling character |
-| `title` |   `!add title <TitleID>`   | Adds the entered Title to the list of available Titles|
+
 | `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
 | `actrl` |   Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered  |
 
