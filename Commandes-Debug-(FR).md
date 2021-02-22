@@ -34,14 +34,9 @@ Commandes générales
 | `eurekastep` |   `!set eurekastep <valeur>`   | Modifie la progression de tous les joueurs autour de vous dans les zones Eurêka en fonction de la valeur entrée | Cela peut-être utile pour modifier l'apparence de zones comme Eurêka Hydatos | Non |
 | `visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles | Oui |
 | `entitytype` |   `!set entitytype <valeur1> <valeur2> <valeur3>`   | Modifie le type de modèle, le type de sous-modèle et le type d'ennemi | `!set entitytype 2 5 4` vous fera apparaître en tant qu'ennemi pour les autres joueurs. `!set entitytype 2 6 1` vous fera apparaître comme un ennemi non ciblable et sans nom affiché. | Oui |
-
-
-!get Commands
-
-
-| Name | Usage | Details |
-|---------|-----------|------------|
-| `pos` |   `!get pos`   | Indique votre position actuelle dans la zone |
+| `bnpcname` |   `!set bnpcname <ID>`   | Modifie le nom de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Cette commande est nécessaire afin d'avoir un nom affiché lorsque vous apparaissez en tant qu'ennemi, car le nom du personnage sera masqué. `!set bnpcname 7970` vous donnera le nom "Owain". | Oui |
+| `bnpcbase` |   `!set bnpcbase <ID>`   | Modifie la base de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Le terme "base" défini des attribus génériques tels que la taille, l'affichage du niveau, et autres flags spécifiques propres à certains ennemis. Ces "bases" peuvent être utilisées sur n'importe quels ennemis, même pour celles normalement prévues pour des ennemis uniques. Par exemple, `!set bnpcbase 882` vous donnera la base d'Odin, ce qui affichera votre nom de personnage en tant que titre sous votre bNPPCName actuel.  | Oui |
+| `displayflags` |   `!set displayflags <ID>`   | Ces flags sont parfois utilisés pour afficher certains effets spécifiques.  | Oui |
 
 !add Commands
 
@@ -52,6 +47,13 @@ Commandes générales
 | `title` |   `!add title <TitleID>`   | Adds the entered Title to the list of available Titles|
 | `op` |   `!add op <OpCode>`   | Sends the OpCode entered  |
 | `actrl` |   Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered  |
+
+!get Commands
+
+
+| Name | Usage | Details |
+|---------|-----------|------------|
+| `pos` |   `!get pos`   | Indique votre position actuelle dans la zone |
 
 !instance Commands
 
