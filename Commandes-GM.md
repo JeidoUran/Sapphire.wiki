@@ -1,4 +1,4 @@
-Les commandes GM utiles sont listées ici. Elles commencent toutes avec le préfixe "//gm" suivi d'un espace. Certaines commandes sont utilisables sur la cible actuelle, il vous suffit d'utiliser la commande normalement tout en ayant une cible. Si la cible est invalide, la commande sera utilisée sur vous, ou échouera, selon les cas.
+Les commandes GM utiles sont listées ici. Elles commencent toutes avec le préfixe "//gm" suivi d'un espace. Certaines commandes sont utilisables sur la cible actuelle, il vous suffit d'ajouter le suffixe "t" à la toute fin de la commande tout en ayant une cible. Si la cible est invalide, la commande sera utilisée sur vous, ou échouera, selon les cas.
 
 
 # Commandes utiles
@@ -6,4 +6,12 @@ Les commandes GM utiles sont listées ici. Elles commencent toutes avec le préf
 |---------|-----------|------------|---------|
 | `item` |   `//gm item <ItemID>`   | Ajoute l'objet entré à votre inventaire | `//gm item 25216` ajoutera un Cristal de Pistosabreur à votre inventaire |
 | `gil` |   `//gm gil <Valeur>`   | Vous octroie le montant de gils entré | `//gm gil 999999999` ajoutera 999 999 999 gils à votre solde |
+| `hp` |   `//gm hp <Valeur>`   | Change vos PV en la valeur entrée | `//gm hp 9999` changera vos PV en 9 999 |
+| `mp` |   `//gm mp <Valeur>`   | Change vos PM en la valeur entrée | `//gm mp 9999` changera vos PM en 9 999 |
+| `lv` |   `//gm lv <Valeur>`   | Change votre niveau en la valeur entrée | `//gm lv 80` vous fera passer niveau 80 |
+| `speed` |   `//gm speed <Valeur>`   | Change votre vitesse en la valeur entrée | `//gm speed 10` multiplie par 10 votre vitesse, `//gm speed 1` vous rends votre vitesse d'origine |
+| `invis` |   `//gm invis`   | Rends votre personnage invisible aux yeux des autres, ou annule cet effet |  |
+| `jump` |   `//gm jump Nom Joueur`   | Vous téléporte sur le joueur entré | `//gm jump Jeido Uran` vous téléportera là où Jeido Uran se trouve |
+| `call` |   `//gm call Nom Joueur`   | Téléporte le joueur entré sur vous | `//gm call Jeido Uran` téléportera  Jeido Uran là où vous vous trouvez |
 | `getpos` |   `//gm getpos`   | Affiche votre position dans la zone actuelle |  |
+| `safetypoint` |   `//gm safetypoint`   | Vous téléporte instantanément à votre étherite de repos |  |
