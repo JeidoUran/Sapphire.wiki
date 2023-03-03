@@ -4,11 +4,39 @@ Commandes générales
 
 | Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
 |---------|-----------|------------|---------|---------|
-| `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5u` vous déplacera 5 yalms vers le haut | Oui |
+| `nudge` |   `!nudge <Valeur> {u/d}`   |  Vous déplace en fonction de la valeur entrée. | `!nudge 5` vous déplacera 5 yalms devant vous, `!nudge 5u` vous déplacera 5 yalms vers le haut | Oui |
 | `info` |   `!info`   | Affiche votre rang de GM et les infos du serveur || Non |
 | `help` |   `!help`   | Liste les commandes Debug utilisables avec votre GMRank || Non |
-| `inject` | `!inject <nom du fichier>` | Injecte un packet capturé au préalable. Visible par tous les personnages aux alentours. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur | `!inject Mes Documents\test.dat`| Non |
-| `injectc` | `!injectc <nom du fichier>` | Injecte un packet de chat capturé au préalable. Le fichier doit se trouver sur l'ordinateur hébergeant le serveur || Non |
+
+Commandes utiles
+| Name | Usage | Details | Exemple |
+|---------|-----------|------------|---------|
+| `!set classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer |
+| `!set model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr. Utiliser CMTool ou Anamnesis pour une liste des modèles/ID |
+| `!set mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur |
+| `!set visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles, voir [Références Visuals](https://github.com/JeidoUran/Sapphire/wiki/R%C3%A9f%C3%A9rences-Visuals) pour une liste non exhaustive |
+| `!add party` |   `!add party`   | Ajoute de force la cible à l'équipe | Utile pour ajouter quelqu'un à l'équipe dans un donjon |
+| `!instance ret` |   `!instance ret`   | Quitte l'instance en cours | Vous ramène à votre zone et position d'avant l'instance |
+| `!random` ou `!dice` ou `!roll` ou `!r` ou `!d`|   `!dice <Valeur>`   | Lance 1dValeur | Si aucune valeur n'est entrée, lance 1d100 par défaut |
+| `!gmrandom` ou `!gmdice` ou `!gmroll` ou `!gmr` ou `!gmd`|   `!gmdice <Valeur>`   | Lance 1dValeur et cache le résultat aux joueurs alentours | Si aucune valeur n'est entrée, lance 1d100 par défaut |
+| `setorder` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande `!rp` |
+
+Commandes de gestion de session
+| Name | Usage | Details | Exemple |
+|---------|-----------|------------|---------|
+| `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande `!rp` |
+| `add` |   `!rp add`   | Ajoute votre cible à la liste des participants à la session RP.
+| `zone` |   `!rp zone <ZoneID> <x> <y> <z>`   | Définit une zone de départ pour la session RP | `!rp zone 621 150 0 124` définira la zone de départ de la session aux Lacs, aux coordonnées internes X150 Y0 Z124
+| `zone current` |   `!rp zone current`   | Définit votre position comme zone de départ pour la session RP | Utilise votre zone et position actuelle pour la zone de départ de la session
+| `theme` |   `!rp theme <theme>`   | Définit un thème pour la session RP | `!rp theme La bataille finale du Bolb` définira le thème de la session RP en `La bataille finale du Bolb`
+| `info` |   `!rp info`   | Vous renvoie une liste des participants, de la zone et du thème de la session RP, sans la déclencher
+| `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
+| `log` |   `!rp log <message>`   | Ajoute manuellement un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
+| `call` |   `!rp call`   | Téléporte tous les participants à la session RP vers vous
+| `loadscreen` |   `!rp loadscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande, ou téléporter un joueur y mets fin
+| `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
+| `clean` |   `!rp clean`   | Remets à zéro la zone et le thème de la session RP
+
 
 !set Commands
 
@@ -21,9 +49,7 @@ Commandes générales
 | `bgm` |   `!set bgm <BGMID>`   | Change la musique actuelle pour tous les joueurs aux alentours | `!set bgm 586` jouera _eScape_ | Non |
 | `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer | Oui |
 | `cfpenalty` |   `!set cfpenalty <time>`   | Inflige une pénalité d'outil de mission (en minutes) || Non |
-| `eorzatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
-| `fly` |   `!set fly`   | Active temporairement le vol, quelle que soit la zone. A réactiver à chaque fois que vous descendez de monture | Par défaut, le vol est activé sur toutes les zones, même celle où c'est normalement impossible, comme les donjons. Cette commande peut servir en cas de dysfonctionnement du vol | Oui |
-| `gmrank` |   `!set gmrank <rank>`   | Modifie le GMRank de la cible. Ne peut pas être utilisé sur vous-même | `!set gmrank 1` passera le GMRank de la cible à 1 | Oui |
+| `eorzeatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
 | `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
 | `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
 | `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été crée. | `!set tpanim 1` affichera l'animation de disparition des Asciens si vous utilisez le modèle correspondant, et vous fera disparaître. `!set tpanim 2` vous fera réapparaître. | Non |
@@ -83,21 +109,6 @@ Commandes générales
 | `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered<br>Only works in InstanceContent|
 | `return` or `ret` | `!instance ret` | Exits the current instance|
 | `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the instance entered|
-
-!rp Commands
-
-| Name | Usage | Details | Exemple |
-|---------|-----------|------------|---------|
-| `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande `!rp` |
-| `add` ou `addnpc` ou `addspec `|   `!rp add`   | Ajoute votre cible à la liste des participants à la session RP, respectivement en tant que joueur, NPC, ou Spectateur
-| `zone` |   `!rp zone <ZoneID> <x> <y> <z>`   | Définit une zone de départ pour la session RP | `!rp zone 621 150 0 124` définira la zone de départ de la session aux Lacs, aux coordonnées internes X150 Y0 Z124
-| `theme` |   `!rp theme <theme>`   | Définit un thème pour la session RP | `!rp theme La bataille finale du Bolb` définira le thème de la session RP en `La bataille finale du Bolb`
-| `test` |   `!rp test`   | Vous renvoie une liste des participants, de la zone et du thème de la session RP, sans la déclencher
-| `start` |   `!rp start`   | Démarre la session RP, et le notifie dans le log serveur. Si une zone a été défini avec `!rp zone`, tous les participants seront téléportés vers cette zone aux coordonnées définies
-| `log` |   `!rp log <message>`   | Ajoute manuellement un message au log serveur | `!rp log Nous nous dirigeons maintenant vers le sommet de la tour` ajoutera le message `Nous nous dirigeons maintenant vers le sommet de la tour` au log serveur
-| `call` |   `!rp call`   | Téléporte tous les participants à la session RP vers vous
-| `loadscreen` |   `!rp loadscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande, ou téléporter un joueur y mets fin
-| `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
 
 
 !replay Commands
