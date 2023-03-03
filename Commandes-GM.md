@@ -13,5 +13,10 @@ Les commandes GM utiles sont listées ici. Elles commencent toutes avec le préf
 | `invis` |   `//gm invis`   | Rends votre personnage invisible aux yeux des autres, ou annule cet effet |  |
 | `jump` |   `//gm jump Nom Joueur`   | Vous téléporte sur le joueur entré | `//gm jump Jeido Uran` vous téléportera là où Jeido Uran se trouve |
 | `call` |   `//gm call Nom Joueur`   | Téléporte le joueur entré sur vous | `//gm call Jeido Uran` téléportera  Jeido Uran là où vous vous trouvez |
+| `raise` |   `//gm raise`   | Ressuscite votre personnage |  |
+| `kill` |   `//gm kill`   | Tue instantanément votre cible |  |
+| `gc` |   `//gm gc <Valeur>`   | Change votre Grande Compagnie en la valeur entrée | `//gm gc 1` vous fera devenir membre du Maelstrom. Pensez à vous assigner un rang avec la commande suivante. |
+| `gcrank` |   `//gm gcrank <Valeur>`   | Change votre rang de Grande Compagnie en la valeur entrée | `//gm gcrank 15`. Utile pour pouvoir acheter une maison personnelle. |
 | `getpos` |   `//gm getpos`   | Affiche votre position dans la zone actuelle |  |
+| `teri_info` |   `//gm teri_info`   | Affiche des informations sur la zone actuelle |  |
 | `safetypoint` |   `//gm safetypoint`   | Vous téléporte instantanément à votre étherite de repos |  |
