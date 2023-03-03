@@ -26,6 +26,8 @@ Les commandes Debug utiles sont listées ici. Elles commencent toutes avec le pr
 | `!set model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr. Utiliser CMTool ou Anamnesis pour une liste des modèles/ID |
 | `!add party` |   `!add party`   | Ajoute de force la cible à l'équipe | Utile pour ajouter quelqu'un à l'équipe dans un donjon |
 | `!instance ret` |   `!instance ret`   | Quitte l'instance en cours | Vous ramène à votre zone et position d'avant l'instance |
+| `!player respawn` |   `!player respawn`   | Force un despawn et un respawn de votre personnage | Utile si votre personnage n'apparaît plus |
+| `!player reset` |   `!player reset`   | Remets à zéro certaines valeurs de votre personnage | Utile si votre personnage n'apparaît plus et que `!player respawn` n'a pas fonctionné |
 | `!system shutdown` |   `!system shutdown`   | Lance l'arrêt de la machine hébergeant le serveur | Vous ne pouvez utiliser cette commande que si vous y avez été autorisé au préalable. Utile si Jeido va se coucher mais que des joueurs continuent à RP. |
 | `!system shutdown cancel` |   `!system shutdown cancel`   | Annule l'arrêt de la machine hébergeant le serveur | Vous ne pouvez utiliser cette commande que si vous y avez été autorisé au préalable. |
 
