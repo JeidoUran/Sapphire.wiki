@@ -1,4 +1,4 @@
-Les commandes Debug sont listées ici. Elles commencent toutes avec le préfixe "!" et ne fonctionnent qu'en mode de discussion /dire. Certaines commandes sont utilisables sur la cible actuelle, il vous suffit d'utiliser la commande normalement tout en ayant une cible. Si la cible est invalide, la commande sera utilisée sur vous, ou échouera, selon les cas.
+Les commandes Debug utiles sont listées ici. Elles commencent toutes avec le préfixe "!" et ne fonctionnent qu'en mode de discussion /dire. Certaines commandes sont utilisables sur la cible actuelle, il vous suffit d'utiliser la commande normalement tout en ayant une cible. Si la cible est invalide, la commande sera utilisée sur vous, ou échouera, selon les cas.
 
 # Commandes générales
 
@@ -10,7 +10,7 @@ Les commandes Debug sont listées ici. Elles commencent toutes avec le préfixe 
 
 
 # Commandes utiles
-| Name | Utilisation | Détails | Exemple |
+| Nom | Utilisation | Détails | Exemple |
 |---------|-----------|------------|---------|
 | `!set classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer |
 | `!action use`|   `!action use <ActionID>`   | Exécute visuellement l'action entrée | Si vous avez une cible, l'action s'effectuera sur celle-ci |
@@ -22,12 +22,15 @@ Les commandes Debug sont listées ici. Elles commencent toutes avec le préfixe 
 | `!rp setorder` |   `!rp setorder <Texte>`   | Mémorise "Texte" | Cette commande et la suivante sont utilisées pour se souvenir de l'ordre de combat. Par exemple `!rp setorder Jeido > Eden > Rasha` |
 | `!rp getorder` ou `!rp init` |   `!rp init`   | Renvoie la variable stockée par `!rp setorder` | Cette commande et la précédente sont utilisées pour se souvenir de l'ordre de combat. Avec l'exemple précédent, `!rp getorder` affichera dans le chat `Jeido > Eden > Rasha` |
 | `!set mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur |
-| `!set visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles, voir [Références Visuals](https://github.com/JeidoUran/Sapphire/wiki/R%C3%A9f%C3%A9rences-Visuals) pour une liste non exhaustive |
+| `!set visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles, voir [Références Visuals](/JeidoUran/Sapphire/wiki/R%C3%A9f%C3%A9rences-Visuals) pour une liste non exhaustive |
 | `!set model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr. Utiliser CMTool ou Anamnesis pour une liste des modèles/ID |
 | `!add party` |   `!add party`   | Ajoute de force la cible à l'équipe | Utile pour ajouter quelqu'un à l'équipe dans un donjon |
 | `!instance ret` |   `!instance ret`   | Quitte l'instance en cours | Vous ramène à votre zone et position d'avant l'instance |
+| `!system shutdown` |   `!system shutdown`   | Lance l'arrêt de la machine hébergeant le serveur | Vous ne pouvez utiliser cette commande que si vous y avez été autorisé au préalable. Utile si Jeido va se coucher mais que des joueurs continuent à RP. |
+| `!system shutdown cancel` |   `!system shutdown cancel`   | Annule l'arrêt de la machine hébergeant le serveur | Vous ne pouvez utiliser cette commande que si vous y avez été autorisé au préalable. |
 
-Commandes de gestion de session
+
+# Commandes de gestion de session RP
 | Name | Usage | Details | Exemple |
 |---------|-----------|------------|---------|
 | `prepare` |   `!rp prepare`   | Prépare une session RP. A utiliser avant toute autre commande `!rp` |
@@ -42,94 +45,3 @@ Commandes de gestion de session
 | `loadscreen` |   `!rp loadscreen`   | Déclenche un écran de chargement pour tous les joueurs autour de vous. Réutiliser la commande, ou téléporter un joueur y mets fin
 | `stop` |   `!rp stop`   | Met fin à la session RP, et le notifie dans le log serveur
 | `clean` |   `!rp clean`   | Remets à zéro la zone et le thème de la session RP
-
-
-!set Commands
-
-| Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
-|---------|-----------|------------|---------|---------|
-| `pos` |   `!set pos <x> <y> <z>`   | Change votre position dans la zone actuelle (note : il s'agit des coordonnées internes et non celles visibles sous la mini-map) |  `!set pos 0 0 0` vous placera aux coordonnées internes 0 0 0 de la zone | Oui |
-| `tele` |   `!set tele <AetheryteID>`   | Téléporte instantanément vers l'étherite dont l'ID à été entré || Non |
-| `discovery` |   `!set discovery <ZoneID> <DiscoverID>`   | Découvre des parties de mini-map en fonction des ID entrés || Non |
-| `discovery_reset` |   `!set discovery_reset`   | Réinitialise toutes les maps du jeu, et les affiche comme étant non-découvertes || Non |
-| `bgm` |   `!set bgm <BGMID>`   | Change la musique actuelle pour tous les joueurs aux alentours | `!set bgm 586` jouera _eScape_ | Non |
-| `classjob` |   `!set classjob <Class/JobID>`   | Change votre Classe en fonction de l'ID entré | `!set classjob 5` pour passer Archer | Oui |
-| `cfpenalty` |   `!set cfpenalty <time>`   | Inflige une pénalité d'outil de mission (en minutes) || Non |
-| `eorzeatime` |   `!set eorzeatime <offset>`   | Décale l'heure éorzéenne du nombre entré pour la totalité des joueurs actuellement connectés || Non |
-| `model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr | Oui |
-| `name` |   `!set name <nom>`   | Modifie temporairement votre nom | `!set name Hello World ?!` changera votre nom en `Hello World ?!`| Oui |
-| `teleportanimation` ou `tpanim` |   `!set tpanim <1 ou 2>`   | Affiche une animation de téléportation spéciale. Ces animations ne fonctionnent que sur les modèles pour lesquelles elles ont été crée. | `!set tpanim 1` affichera l'animation de disparition des Asciens si vous utilisez le modèle correspondant, et vous fera disparaître. `!set tpanim 2` vous fera réapparaître. | Non |
-| `gearmodel` |   `!set gearmodel <slot> <valeur>`   | Modifie le visuel du slot d'équipement entré | A tester | Non |
-| `mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur | Oui |
-| `festival` |   `!set festival <festivalID> <additionalID>`   | Active les festivaux entrés | Les festivaux sont ce qui permets à certaines map de s'altérer dynamiquement, comme par exemple les cité-États lors d'évènements saisonniers | Non |
-| `festivaldisable` |   `!set festivaldisable`   | Désactive tout festival en cours || Non |
-| `eurekastep` |   `!set eurekastep <valeur>`   | Modifie la progression de tous les joueurs autour de vous dans les zones Eurêka en fonction de la valeur entrée | Cela peut-être utile pour modifier l'apparence de zones comme Eurêka Hydatos | Non |
-| `visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles | Oui |
-| `entitytype` |   `!set entitytype <valeur1> <valeur2> <valeur3>`   | Modifie le type de modèle, le type de sous-modèle et le type d'ennemi | `!set entitytype 2 5 4` vous fera apparaître en tant qu'ennemi pour les autres joueurs. `!set entitytype 2 6 1` vous fera apparaître comme un ennemi non ciblable et sans nom affiché. | Oui |
-| `bnpcname` |   `!set bnpcname <ID>`   | Modifie le nom de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Cette commande est nécessaire afin d'avoir un nom affiché lorsque vous apparaissez en tant qu'ennemi, car le nom du personnage sera masqué. `!set bnpcname 7970` vous donnera le nom "Owain". | Oui |
-| `bnpcbase` |   `!set bnpcbase <ID>`   | Modifie la base de bNPC. Ne fonctionne que si vous apparaissez en tant qu'ennemi. | Le terme "base" défini des attribus génériques tels que la taille, l'affichage du niveau, et autres flags spécifiques propres à certains ennemis. Ces "bases" peuvent être utilisées sur n'importe quels ennemis, même pour celles normalement prévues pour des ennemis uniques. Par exemple, `!set bnpcbase 882` vous donnera la base d'Odin, ce qui vous donnera une taille de 1, et affichera votre nom de personnage en tant que titre sous votre bNPPCName actuel, entre autres.  | Oui |
-| `displayflags` |   `!set displayflags <ID>`   | Modifie les DisplayFlags en fonction de la valeur entrée | Ces flags sont parfois utilisés pour afficher certains effets spécifiques.  | Oui |
-
-!add Commands
-
-| Nom | Utilisation | Détails | Exemple | Utilisable sur cible |
-|---------|-----------|------------|---------|---------|
-| `title` |   `!add title <TitleID>`   | Ajoute le titre entré à la liste des titres || Non |
-| `bnpc` |   `!add bnpc <bNPCTemplateName>`   | Fait apparaître le bNPC entré à l'endroit où vous vous trouvez. Les noms de bNPC sont visibles sur la base de données, par exemple `!add bnpc littleladybug_49`) || Non |
-| `op` |   `!add op <OpCode>`   | Exécute l'opcode entré  || Non |
-| `actrl` | Refer to the [Actor Control](/SapphireServer/Sapphire/wiki/ActorControl) page for usage   | Sends the Actor Control entered || Non |
-| `party` | `!add party` | Ajoute directement le joueur ciblé à l'équipe, quelle que soit les conditions || Oui |
-
-!get Commands
-
-
-| Name | Usage | Details |
-|---------|-----------|------------|
-| `pos` |   `!get pos`   | Indique votre position actuelle dans la zone |
-
-!instance Commands
-
-| Name | Usage | Details |
-|------|-------|---------|
-| `create` or `cr` | `!instance cr <ContentFinderConditionID>` | Creates an instance for the InstanceContent entered and gives you its ID |
-| `bind` | `!instance bind <InstanceID>` | Binds player to the instance entered |
-| `unbind` | `!instance unbind <InstanceID>` | Unbinds player from the instance entered |
-| `createzone` or `crz` | `!instance crz <ZoneID>` | Creates an instance for the zone or PublicContent entered and gives you its ID|
-| `set` | `!instance set <index> <value>` | Alters the director vars of the instance |
-| `objstate` | `!instance objflag <Eobj Name> <state>` | Alters the state of the eobj entered<br>(In most cases, `1` disables them, and `0` enables them)|
-| `objflag` | `!instance objflag <Eobj Name> <flag1> <flag2>` | Alters the flags of the eobj entered|
-| `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered<br>Only works in InstanceContent|
-| `return` or `ret` | `!instance ret` | Exits the current instance|
-| `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the instance entered|
-
-!publiccontent or !pc Commands
-
-| Name | Usage | Details |
-|------|-------|---------|
-| `create` or `cr` | `!instance cr <ContentFinderConditionID>` | Creates an instance for the PublicContent entered and gives you its ID |
-| `bind` | `!instance bind <InstanceID>` | Binds player to the instance entered |
-| `unbind` | `!instance unbind <InstanceID>` | Unbinds player from the instance entered |
-| `set` | `!instance set <index> <value>` | Alters the director vars of the instance |
-| `objstate` | `!instance objflag <Eobj Name> <state>` | Alters the state of the eobj entered<br>(In most cases, `1` disables them, and `0` enables them)|
-| `objflag` | `!instance objflag <Eobj Name> <flag1> <flag2>` | Alters the flags of the eobj entered|
-| `bgm` | `!instance bgm <BGMID>` | Changes the current background music to the one entered<br>Only works in InstanceContent|
-| `return` or `ret` | `!instance ret` | Exits the current instance|
-| `remove` or `rm` | `!instance rm <InstanceID>` | Deletes the instance entered|
-
-
-!replay Commands
-
-| Name | Usage | Details |
-|---------|-------|---------|
-| `start` |   `!replay start <folder name>`   | Starts replaying the packets contained in the folder entered |
-| `stop` |   `!replay stop`   | Stops a replay |
-| `info` |   `!replay info`   | Shows infos about an ongoing replay |
-
-!script Commands
-
-| Name | Usage | Details |
-|------|-------|---------|
-| `unload` | `!script unload <name>` | Unloads a currently loaded script via its set name |
-| `find` or `f` | `!script find <name>` | Searches loaded scripts names for the search term - case sensitive |
-| `load` or `l` | `!script load <path>` | Loads the specified script from the supplied path |
-| `queuereload` or `qrl` | `!script find queuereload <name>` | Queues a script to be reloaded on the next server tick |
