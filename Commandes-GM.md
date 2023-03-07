@@ -18,6 +18,6 @@ Les commandes GM utiles sont listées ici. Elles commencent toutes avec le préf
 | `kill` |   `//gm kill`   | Tue instantanément votre cible |  |
 | `gc` |   `//gm gc <Valeur>`   | Change votre Grande Compagnie en la valeur entrée | `//gm gc 1` vous fera devenir membre du Maelstrom. Pensez à vous assigner un rang avec la commande suivante pour éviter des crashs. |
 | `gcrank` |   `//gm gcrank <Valeur>`   | Change votre rang de Grande Compagnie en la valeur entrée | `//gm gcrank 11`. Utile pour pouvoir acheter une maison personnelle. |
-| `getpos` |   `//gm getpos`   | Affiche votre position dans la zone actuelle |  |
+| `getpos` |   `//gm getpos`   | Affiche votre position dans la zone actuelle | Il s'agit de la position interne, pas des coordonnées affichées sous la mini-map |
 | `teri_info` |   `//gm teri_info`   | Affiche des informations sur la zone actuelle |  |
 | `safetypoint` |   `//gm safetypoint`   | Vous téléporte instantanément à votre étherite de repos |  |
