@@ -23,7 +23,7 @@ Les commandes Debug utiles sont listées ici. Elles commencent toutes avec le pr
 | `!rp getorder` ou `!rp init` |   `!rp init`   | Renvoie la variable stockée par `!rp setorder` | Cette commande et la précédente sont utilisées pour se souvenir de l'ordre de combat. Avec l'exemple précédent, `!rp getorder` affichera dans le chat `Jeido > Eden > Rasha` |
 | `!set mount` |   `!set mount <MountID>`   | Fait apparaître la monture entrée | `!set mount 119` pour utiliser le faucon transporteur |
 | `!set visual` |   `!set visual <id>`   | Affiche un effet visuel | Tous les effets de statut, mais aussi les effets visuels de nombreux ennemis sont disponibles, voir [Références Visuals](/JeidoUran/Sapphire/wiki/R%C3%A9f%C3%A9rences-Visuals) pour une liste non exhaustive |
-| `!tell` |   `!tell <Nom Joueur> <Message>`   | Force l'envoi d'un murmure au joueur entré | Utile pour communiquer par /murmure dans un donjon |
+| `!tell` |   `!tell <Nom Joueur> <Message>`   | Force l'envoi d'un murmure au joueur entré | Utile pour communiquer par /murmure dans un donjon. `!tell Jeido Uran Salut` enverra le message "Salut" à Jeido Uran |
 | `!set model` |   `!set model <ModelChara>`   | Modifie votre apparence. | `!set model 2335` vous transformera en Midgardsormr. Utiliser CMTool ou Anamnesis pour une liste des modèles/ID |
 | `!add party` |   `!add party`   | Ajoute de force la cible à l'équipe | Utile pour ajouter quelqu'un à l'équipe dans un donjon |
 | `!instance ret` |   `!instance ret`   | Quitte l'instance en cours | Vous ramène à votre zone et position d'avant l'instance |
